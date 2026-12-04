@@ -22,16 +22,16 @@
     "url": "https://api.myfoodforest.io/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.myfoodforest.io.ico",
     "slug": "my-food-forest-api",
-    "status": "down",
-    "uptime": "99.91%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.95%",
-    "uptimeYear": "99.91%",
+    "status": "up",
+    "uptime": "99.90%",
+    "uptimeDay": "99.39%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.94%",
+    "uptimeYear": "99.90%",
     "time": 548,
-    "timeDay": 368,
-    "timeWeek": 474,
-    "timeMonth": 558,
+    "timeDay": 401,
+    "timeWeek": 473,
+    "timeMonth": 556,
     "timeYear": 548,
     "dailyMinutesDown": {
       "2026-09-08": 16,
@@ -45,7 +45,7 @@
       "2026-10-22": 37,
       "2026-10-29": 16,
       "2026-11-22": 20,
-      "2026-12-04": 1
+      "2026-12-04": 9
     }
   },
   {
@@ -53,16 +53,16 @@
     "url": "https://plants.myfoodforest.io/health",
     "icon": "https://icons.duckduckgo.com/ip3/plants.myfoodforest.io.ico",
     "slug": "plant-database-api",
-    "status": "down",
-    "uptime": "99.92%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.92%",
+    "status": "up",
+    "uptime": "99.91%",
+    "uptimeDay": "99.41%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.91%",
     "time": 534,
-    "timeDay": 369,
-    "timeWeek": 551,
-    "timeMonth": 461,
+    "timeDay": 385,
+    "timeWeek": 536,
+    "timeMonth": 460,
     "timeYear": 534,
     "dailyMinutesDown": {
       "2026-09-08": 16,
@@ -75,7 +75,7 @@
       "2026-10-21": 25,
       "2026-10-22": 37,
       "2026-10-29": 16,
-      "2026-12-04": 1
+      "2026-12-04": 9
     }
   },
   {
@@ -83,17 +83,17 @@
     "url": "https://plantdatabase.myfoodforest.io/api/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/plantdatabase.myfoodforest.io.ico",
     "slug": "plant-database-website",
-    "status": "down",
+    "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.42%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.89%",
-    "time": 433,
-    "timeDay": 389,
-    "timeWeek": 482,
-    "timeMonth": 450,
-    "timeYear": 433,
+    "time": 434,
+    "timeDay": 443,
+    "timeWeek": 490,
+    "timeMonth": 452,
+    "timeYear": 434,
     "dailyMinutesDown": {
       "2026-09-08": 16,
       "2026-09-11": 17,
@@ -105,7 +105,7 @@
       "2026-10-21": 25,
       "2026-10-22": 37,
       "2026-10-29": 16,
-      "2026-12-04": 1
+      "2026-12-04": 8
     }
   },
   {
@@ -113,16 +113,16 @@
     "url": "https://myfoodforest.app",
     "icon": "https://icons.duckduckgo.com/ip3/myfoodforest.app.ico",
     "slug": "admin-portal",
-    "status": "down",
+    "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.44%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.93%",
     "time": 862,
-    "timeDay": 584,
-    "timeWeek": 991,
-    "timeMonth": 982,
+    "timeDay": 701,
+    "timeWeek": 985,
+    "timeMonth": 981,
     "timeYear": 862,
     "dailyMinutesDown": {
       "2026-09-08": 16,
@@ -133,7 +133,7 @@
       "2026-10-21": 25,
       "2026-10-22": 37,
       "2026-10-29": 16,
-      "2026-12-04": 1
+      "2026-12-04": 8
     }
   },
   {
@@ -141,16 +141,16 @@
     "url": "https://www.myfoodforest.store/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/www.myfoodforest.store.ico",
     "slug": "webshop",
-    "status": "down",
-    "uptime": "96.49%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "96.49%",
+    "status": "up",
+    "uptime": "96.48%",
+    "uptimeDay": "99.45%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "96.48%",
     "time": 459,
-    "timeDay": 307,
-    "timeWeek": 516,
-    "timeMonth": 545,
+    "timeDay": 361,
+    "timeWeek": 511,
+    "timeMonth": 544,
     "timeYear": 459,
     "dailyMinutesDown": {
       "2026-10-10": 603,
@@ -159,7 +159,7 @@
       "2026-10-21": 25,
       "2026-10-22": 37,
       "2026-10-29": 16,
-      "2026-12-04": 0
+      "2026-12-04": 8
     }
   }
 ]
